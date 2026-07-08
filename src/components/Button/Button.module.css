@@ -1,0 +1,28 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+/* Стилизация вариантов на основе дизайн-системы */
+.primary {
+  background-color: var(--accent);
+  color: #000;
+}
+.primary:hover { background-color: var(--accent-hover); }
+
+.secondary {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--text-secondary);
+}
+.secondary:hover { background-color: var(--bg-surface-hover); }

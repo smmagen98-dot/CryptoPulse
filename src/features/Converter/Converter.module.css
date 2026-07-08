@@ -1,0 +1,113 @@
+.converterSection {
+  padding: 100px 40px;
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin-bottom: 48px;
+}
+
+.converterCard {
+  background: rgba(26, 32, 39, 0.6);
+  border: 1px solid var(--bg-surface-hover);
+  border-radius: 24px;
+  padding: 40px;
+  max-width: 500px;
+  margin: 0 auto;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.label {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  padding: 16px;
+  background: rgba(11, 14, 17, 0.8);
+  border: 1px solid var(--bg-surface-hover);
+  border-radius: 12px;
+  color: var(--text-primary);
+  font-size: 18px;
+  font-weight: 600;
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.input:focus {
+  border-color: var(--accent);
+}
+
+.select {
+  position: absolute;
+  right: 12px;
+  background: var(--bg-surface);
+  border: 1px solid var(--bg-surface-hover);
+  color: var(--text-primary);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.resultText {
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 600;
+  text-align: center;
+  margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+  .converterSection {
+    padding: 60px 20px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .converterCard {
+    padding: 24px; /* Уменьшаем внутренние паддинги карточки */
+  }
+
+  .input {
+    padding: 12px;
+    font-size: 16px;
+  }
+  
+  .select {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+}

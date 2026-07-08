@@ -1,0 +1,29 @@
+{
+  "name": "cryptopulse",
+  "version": "1.0.0",
+  "description": "src/\r ├── assets/              # Статика: svg-иконки, изображения, шрифты\r │   └── icons/\r ├── components/          # UI-компоненты общего назначения (Atomic Design)\r │   ├── Button/\r │   │   ├── Button.tsx\r │   │   ├── Button.module.css\r │   │   └── types.ts\r │   ├── Input/\r │   └── Card/\r ├── features/            # Крупные бизнес-блоки (фичи) лендинга\r │   ├── CryptoTracker/   # Пример: интерактивный трекер курсов\r │   │   ├── components/  # Внутренние компоненты этой фичи (напр. CryptoRow)\r │   │   ├── hooks/       # Кастомные хуки для логики (напр. useCryptoData)\r │   │   ├── CryptoTracker.tsx\r │   │   └── CryptoTracker.module.css\r │   └── Converter/       # Пример: калькулятор/конвертер валют\r ├── layout/              # Глобальная обвязка страницы\r │   ├── Header/\r │   ├── Footer/\r │   └── Layout.tsx\r ├── styles/              # Глобальные стили и переменные\r │   ├── variables.css    # Цвета, шрифты, отступы (CSS Variables)\r │   └── global.css       # Сброс стилей (reset.css)\r ├── types/               # Общие типы и интерфейсы TypeScript\r │   └── market.ts\r └── App.tsx",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "gh-pages": "^6.3.0",
+    "typescript": "^6.0.3"
+  }
+}

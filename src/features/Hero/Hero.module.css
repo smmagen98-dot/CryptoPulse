@@ -1,0 +1,171 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: calc(100vh - 70px);
+  padding: 40px 80px;
+  padding-top: 60px; 
+  max-width: 1280px; /* Немного сузим, чтобы контент не разъезжался по краям */
+  margin: 0 auto;
+  gap: 80px;
+}
+
+.content {
+  flex: 1;
+  max-width: 600px;
+  text-align: left;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(224, 177, 43, 0.1);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 54px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}
+
+.gradientText {
+  background: linear-gradient(135deg, #e0b12b 0%, #ffdf7a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.description {
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+}
+
+/* Правая сторона с карточками */
+.cardsContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 380px; /* Гарантирует, что карточки не сожмутся в кашу */
+  max-width: 440px;
+}
+
+.cryptoCard {
+  background: rgba(26, 32, 39, 0.6);
+  border: 1px solid var(--bg-surface-hover);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between; /* Выталкивает инфо влево, а цену вправо */
+  align-items: center;
+  width: 100%; /* Занимает всю ширину контейнера */
+  transition: all var(--transition-fast);
+  backdrop-filter: blur(6px);
+}
+
+.cryptoCard:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 30px rgba(224, 177, 43, 0.08);
+}
+
+.coinInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.coinName {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.coinSymbol {
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.coinMeta {
+  text-align: right;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.change {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.positive { color: #00e676; }
+.negative { color: #ff5252; }
+
+/* Переход на мобильный режим для экранов меньше 968px */
+@media (max-width: 968px) {
+  .hero {
+    flex-direction: column; /* Выстраиваем контент вертикально */
+    text-align: center;
+    padding: 40px 24px;     /* Уменьшаем отступы по бокам */
+    gap: 40px;
+    min-height: auto;       /* Убираем жесткую высоту */
+  }
+
+  .content {
+    text-align: center;     /* Центрируем текст на мобилках */
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 36px;        /* Уменьшаем шрифт заголовка */
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .actions {
+    justify-content: center; /* Центрируем кнопки */
+  }
+
+  .cardsContainer {
+    max-width: 100%;
+    width: 100%;
+    min-width: unset;       /* Снимаем ограничение ширины */
+  }
+}
+
+/* Совсем маленькие экраны (смартфоны до 480px) */
+@media (max-width: 480px) {
+  .actions {
+    flex-direction: column; /* Кнопки встают одна под другую */
+    width: 100%;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+}
+
+
